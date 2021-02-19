@@ -13,7 +13,7 @@ _Please note that if data are available in electronic format in a centralized da
 _**Please carefully go through the following sections that explain which type of aggregation is required for the different animal species in order to produce data according to the TSE data reporting requirements.**_
 
 Aggregated figures shall be calculated by grouping individual results based on a set of variables. This set of variables is called _**context**_, as also referred in the [technical report](https://www.efsa.europa.eu/en/supporting/pub/en-1153) produced by EFSA in 2016. The variables of the context are the following ones (the first 3 also identify the report):
-* _**Reporting/Sampling country**_: (this is set in [Preferences](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Preferences) in the tool);
+* _**Reporting/Sampling country**_: (this is set in [Preferences](https://github.com/openefsa/tse-reporting-tool/wiki/Preferences) in the tool);
 * _**Reporting/Sampling year**_: (this is set when creating a new report in the tool);
 * _**Reporting/Sampling month**_: (this is set when creating a new report in the tool);
 * Animal _**Species**_;
@@ -28,7 +28,7 @@ Aggregated figures shall be calculated by grouping individual results based on a
 
 For **RGT** (Random genotyping), both the _**Allele 1**_ and _**Allele 2**_ fields should be compiled since they are considered part of the context (TSE data reporting tool version 1.2.4 or greater). These fields describe the two alleles of the ovine _PRNP_ gene genotyped in a sample of the general sheep population.
 
-Remember that the configuration of the data reporting requirements for CWD (CWD Extended context) is in the [preferences](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Preferences) page.  
+Remember that the configuration of the data reporting requirements for CWD (CWD Extended context) is in the [preferences](https://github.com/openefsa/tse-reporting-tool/wiki/Preferences) page.  
 
 **If your country uses more than one rapid/screening test, you will have to submit multiple aggregated data, one for each rapid test.**
 

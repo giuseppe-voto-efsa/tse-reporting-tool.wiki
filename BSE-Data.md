@@ -7,7 +7,7 @@ In order to prepare BSE data, reporting countries need to produce (by querying t
 * the _**total number of tested animals**_ (_**Tested~**_ – automatically calculated by the tool as the sum of _**Negative~**_, _**Positive~**_ and _**Inconclusive~**_); 
 * the number of _**unsuitable samples**_ , i.e. samples which were considered not suitable for testing, and for this reason not concurring in defining the total number of tested animals (_**Unsuitable~**_).
 
-In order to aggregate the data as such, the reporting countries need to ’group by’ the tested animals according to the following fields (see also the [context definition](https://github.com/openefsa/TSE-data-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type and First test. In the tool, the husbandry system is pre-filled for BSE reporting with _Farmed_. 
+In order to aggregate the data as such, the reporting countries need to ’group by’ the tested animals according to the following fields (see also the [context definition](https://github.com/openefsa/tse-reporting-tool/wiki/Data-Preparation)): Country, Sampling year, Sampling month, Species, Age class, Target group, First test type and First test. In the tool, the husbandry system is pre-filled for BSE reporting with _Farmed_. 
 
 As an example, the output of the query could look like this:
 <p align="center">

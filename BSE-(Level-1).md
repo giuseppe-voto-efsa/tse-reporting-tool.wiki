@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete the Aggregated Data (level 1) for BSE, reporting countries need to populate the following fields with aggregated data as specified in the BSE data preparation [page](https://github.com/openefsa/TSE-data-reporting-tool/wiki/BSE-Data).
+In order to complete the Aggregated Data (level 1) for BSE, reporting countries need to populate the following fields with aggregated data as specified in the BSE data preparation [page](https://github.com/openefsa/tse-reporting-tool/wiki/BSE-Data).
 
 The fields for the monitoring of BSE in the aggregated data level are:
 

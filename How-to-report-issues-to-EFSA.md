@@ -6,7 +6,7 @@ either directly in _**GitHub**_ or via _**e-mail**_.
 ## Reporting issues in GitHub
 If the issue is a bug of the application (e.g. the application crashed) please report directly in GitHub where the Wiki manual and the source code of the tool are hosted. In this way, the developers of the application will be immediately notified of the problem and they will try to solve it as soon as possible.
 
-It is possible to report issues in GitHub simply by clicking [here](https://github.com/openefsa/TSE-data-reporting-tool/issues/new). Please note that _**you need a GitHub account to report an issue**_. If you do not have a GitHub account, the previous link will open the signup page to first create your account.
+It is possible to report issues in GitHub simply by clicking [here](https://github.com/openefsa/tse-reporting-tool/issues/new). Please note that _**you need a GitHub account to report an issue**_. If you do not have a GitHub account, the previous link will open the signup page to first create your account.
 
 A GitHub issue requires a title and a description of the problem. Please add the TSE data reporting tool version you are using and _**attach the log of the application**_ (available since version 1.1.3). More precisely, you can find the _**logs**_ folder in the _**app**_ directory where you have installed the tool (e.g. _**C:/EFSA/EFSA-TSE-data-submission-tool-installer-win-64**_ or _**C:EFSA/EFSA-TSE-data-submission-tool-installer-win-32**_). Simply zip it and attach it to the issue.
 Note that it is also possible to attach screenshots.

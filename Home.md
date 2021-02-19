@@ -12,5 +12,5 @@ In addition, a manual for data reporting via XML file (for users not using the t
 Please note that, in order to be able to upload and submit the data to DCF, a data provider account is required. For the registration of new users, your country’s representative to the TSE subgroup of the Zoonoses Monitoring Data Network should send an email to **zoonoses_support@efsa.europa.eu**. If you are already registered and you forgot your password, please write an email to servicedesk@efsa.europa.eu.
 
 <p align="right">
-   <a href="https://github.com/openefsa/TSE-data-reporting-tool/wiki/Disclaimer">Next</a>
+   <a href="https://github.com/openefsa/tse-reporting-tool/wiki/Disclaimer">Next</a>
 </p>
