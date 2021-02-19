@@ -24,7 +24,7 @@
 
 4. Open the extracted folder and check that it contains:
 
-   * 2 folders named _**config**_ and _**jre1.8.0.152**_ (_**jre1.8.0.111**_ if you installed the 64-bit version)
+   * 2 folders named _**config**_ and _**jre1.8.0.221_x86**_ (_**jre1.8.0.221**_ if you installed the 64-bit version)
    * 1 executable file _**TSE.exe**_.
 
 
