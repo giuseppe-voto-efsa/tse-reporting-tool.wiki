@@ -9,9 +9,8 @@
 </p>
 
 
-2. Download the installer by selecting the appropriate version for your operating system. Check whether your computer is running a 32-bit OS or 64-bit by following the [guide from Microsoft](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64):
-   * [TSE 32bit](https://github.com/openefsa/tse-reporting-tool/releases/download/2.0.0/EFSA-TSE-data-submission-tool-installer-win-32bit.zip)
-   * [TSE 64bit](https://github.com/openefsa/tse-reporting-tool/releases/download/2.0.0/EFSA-TSE-data-submission-tool-installer-win-64bit.zip)
+2. Download the [TSE installer](https://github.com/openefsa/tse-reporting-tool/releases/latest/download/EFSA-TSE-data-submission-tool-installer-win-64bit.zip).\
+_For users that have older systems than Windows 10, verify that your computer is running a 64-bit OS by following the [guide from Microsoft](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64). If your computer is running a 32-bit OS, then download the [TSE 32bit](https://github.com/openefsa/tse-reporting-tool/releases/latest/download/EFSA-TSE-data-submission-tool-installer-win-32bit.zip) file._
 
 3. The download should automatically start. Once the download is completed, extract all the content of the zip file into the previous created **_'C:\EFSA_** folder (using any tool able to handle .zip files such as WinZip, [7-Zip](http://www.7-zip.org/download.html) or WinRAR). The file extraction will create a sub-folder named _**'EFSA-TSE-data-submission-tool-installer-win-32bit'**_ or _**'EFSA-TSE-data-submission-tool-installer-win-64bit'**_, depending on the downloaded version.
 
@@ -24,7 +23,7 @@
 
 4. Open the extracted folder and check that it contains:
 
-   * 2 folders named _**config**_ and _**jre1.8.0.221_x86**_ (_**jre1.8.0.221**_ if you installed the 64-bit version)
+   * 2 folders named _**config**_ and _**jre1.8.0.221**_ (_**jre1.8.0.221_x86**_ if you installed the 32-bit version)
    * 1 executable file _**TSE.exe**_.
 
 
@@ -33,12 +32,12 @@
 </p>
 
 
-5. Double click on the 'TSE.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and will install it into your local folder. Make sure you are connected to the internet before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending on the operating system and the internet connection. 
+5. Double click on the 'TSE.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and will install it into your local folder. Make sure you are connected to the internet before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending on the operating system and the internet connection.
 
 6. The program will automatically open at the end of the installation. If, instead, you experience a connection issue and the download is blocked, first of all check your internet connection. If you are able to use an internet browser such as Internet Explorer, Firefox or Chrome, but you get a connection error when you run the launcher, the issue might be caused by the proxy configuration in your network. In this case please check the proxy configuration, as described [here](ProxyConfiguration). After the proxy configuration is performed, restart from step 5 by clicking on 'TSE.exe'.
 
 
-7. The program will automatically open at the end of the installation showing the 'Preferences' window as shown below: 
+7. The program will automatically open at the end of the installation showing the 'Preferences' window as shown below:
 
 
 <p align="center">
@@ -57,7 +56,7 @@ admin rights in the system. In this case please ask for support to IT administra
 </p>
 
 
-_Note that the application shall always be launched from the **_TSE.exe_** file in order to allow the system to check for updates._
+_Note that the application shall always be launched from the **TSE.exe** file in order to allow the system to check for updates._
 You can add shortcut to your desktop in order to be able to directly access the tool.
 
 <p align="right">
