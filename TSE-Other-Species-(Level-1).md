@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete Aggregated Data (level 1) for TSE (Other species), reporting countries need to populate in the following fields with aggregated data as specified in the data preparation [page](https://github.com/openefsa/tse-reporting-tool/wiki/BSE-Data).
+In order to complete Aggregated Data (level 1) for TSE (Other species), reporting countries need to populate in the following fields with aggregated data as specified in the data preparation [page](BSE-Data).
 
 The fields for the monitoring of TSE (other species) in the aggregated data level are:
 

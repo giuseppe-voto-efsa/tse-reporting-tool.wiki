@@ -12,8 +12,8 @@
 * **Internet connection**: required to allow the software to scan for updates and to connect to DCF.
 
 The process of installing the TSE data reporting tool has been further simplified since the version 1.3.3. 
-* Follow this installation process if you are an **external users** (https://github.com/openefsa/tse-reporting-tool/wiki/External-users)
-* Follow this installation process if you are an **internal (EFSA) users** (https://github.com/openefsa/tse-reporting-tool/wiki/Internal-(EFSA)-users)
+* Follow this installation process if you are an [**external users**](External-users-with-the-TSE-tool-already-installed)
+* Follow this installation process if you are an [**internal (EFSA) users**](Internal-(EFSA)-users)
 
 
 <p align="right">

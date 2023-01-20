@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-In order to complete Aggregated Data (level 1) for Scrapie (sheep and goats), reporting countries need to populate the following fields with aggregated data calculated as specified in the Scrapie data preparation [page](https://github.com/openefsa/tse-reporting-tool/wiki/Scrapie-Data).
+In order to complete Aggregated Data (level 1) for Scrapie (sheep and goats), reporting countries need to populate the following fields with aggregated data calculated as specified in the Scrapie data preparation [page](Scrapie-Data).
 
 The fields for the monitoring of SCRAPIE in the aggregated data level are:
 * _**Data check**_: not editable, contains error/warning messages which guide the user during the editing

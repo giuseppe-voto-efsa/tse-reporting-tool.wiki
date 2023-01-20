@@ -13,7 +13,7 @@ _All the documentation of the TSE reporting tool can be found in this wiki manua
 
 ![](images/capture2.png)
 
-Due to the new Oracle Technology Network License Agreement for Oracle Java SE, EFSA can no longer distribute the JRE (Java Runtime Environment) with the external installer of the TSE Reporting Tool. Therefore, in order to have your TSE Reporting Tool working properly, we kindly ask you to follow the below instructions to download and extract its new version:
+We kindly ask you to follow the below instructions to download and extract its new version:
 
 - If you are a new user that has no previous version of the TSE Reporting Tool installed in your computer, please follow the [instructions](External-users-without-TSE-installation-(New-user))
 - If you are a user that has already installed the TSE Reporting Tool (any version) in your computer, please follow the [instructions](External-users-with-the-TSE-tool-already-installed)

@@ -47,7 +47,7 @@ Once all the fields are completed (at least the mandatory ones), the **_Data che
 
 The diagnostic protocols are assumed not to vary that much within a country. For this reason, the selected values will be used as pre-filled values during the data entry, in order to speed up the creation of the reports. In any case, it is possible for the data provider to modify the selected test at any time during the data reporting. 
 
-The different testing schemes for BSE, scrapie and CWD are described later in at: [Testing schemes](https://github.com/openefsa/tse-reporting-tool/wiki/TSETestingSchemes). The list of available analytical methods have been generated in consultation with the EURL.
+The different testing schemes for BSE, scrapie and CWD are described later in at: [Testing schemes](TSETestingSchemes). The list of available analytical methods have been generated in consultation with the EURL.
 
 <p align="right">
    <a href="Settings" align="right">Next</a>
