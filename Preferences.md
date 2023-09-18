@@ -5,9 +5,8 @@
     <img src="images/preferences.png" alt="Image" height="100" />
 </p>
 
-There are 3 types of fields: 
+There are 2 types of fields: 
 * mandatory (marked with an asterisk *)
-* mandatory under specific conditions (marked with a tilde ~)
 * non-mandatory (without a sign), they can be left blank 
 
 In the preferences, there are only mandatory fields, which must be filled and non-mandatory fields that can be left empty.
@@ -26,11 +25,15 @@ _Please note that following fields are meant to store default values for analyti
 
 * **_Screening CWD_**, select the rapid/screening test more commonly used for CWD in the reporting country. If your country does not conduct testing for CWD in cervids, pick randomly one test from the list.
 
+* **_Screening TSE (OS)_**, select the rapid/screening test more commonly used for TSE other species in the  reporting country
+
 * **_Confirmatory BSE_**, select the confirmatory test more commonly used for BSE in the reporting country
 
 * **_Confirmatory SCRAPIE_**, select the confirmatory test more commonly used for SCRAPIE in the reporting country
 
 * **_Confirmatory CWD_**, select the confirmatory test more commonly used for CWD in the reporting country
+
+* **_Confirmatory TSE (OS)_**, select the confirmatory test more commonly used for TSE other species in the reporting  country
 
 * **_Discriminatory BSE_**, select the discriminatory test more commonly used for BSE in the reporting country
 
@@ -38,8 +41,9 @@ _Please note that following fields are meant to store default values for analyti
 
 * **_Discriminatory CWD_**, select the discriminatory test more commonly used for CWD in the reporting country. If your country does not conduct testing for CWD in cervids, pick randomly one test from the list.
 
-Once all the fields are completed (at least the mandatory ones), the **_Data check_** column change its message to **_OK_** in green. Continue the first configuration process by clicking the _**Save**_ button at the bottom of the window to save the preferences.
+* **_Discriminatory TSE (OS)_**, select the discriminatory test more commonly used for TSE other species in the  reporting country
 
+Once all the fields are completed (at least the mandatory ones), the **_Data check_** column change its message to **_OK_** in green. Continue the first configuration process by clicking the _**Save**_ button at the bottom of the window to save the preferences 
 
 <p align="center">
     <img src="images/preferences2.png" alt="Image" height="100" />

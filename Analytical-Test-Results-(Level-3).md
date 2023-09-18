@@ -30,7 +30,7 @@ In order to complete “Analytical Test results” data (level 3) reporting coun
 
 * _**Res ID***_: the _result ID_ of the specific record is automatically assigned by the tool. Please note that this field is editable. It shall contain the unique ID assigned to the test at country level (if available)
 
-* _**Test type***_: the type of the test conducted. The available options are:
+* _**Test type***_: the type of the test conducted. The following available options are configured in Preferences, but are editable:
    * Screening
    * Confirmatory
    * Discriminatory (applicable only to BSE and scrapie since TSE tool version 2.0.0)
@@ -45,7 +45,7 @@ In order to complete “Analytical Test results” data (level 3) reporting coun
 
 * _**Year of analysis***_: the year of execution of the test
 
-* **_Allele 1_~**: the polymorphisms at codons 136, 146, 154 and 171 of the _PRNP_ gene for sheep and (since TSE tool version 2.0.0) at codons 146 and 222 of the _PRNP_ gene for goats that compose half of the genotype. 
+* **_Allele 1_~**: the polymorphisms at codons 136, 146, 154 and 171 of the _PRNP_ gene for sheep and (since TSE tool version 2.0.0) at codons 146 and 222 of the _PRNP_ gene for goats that compose half of the genotype. Please note that these fields, regard only sheep and goat (SCRAPIE cases). 
 
   **Genotype reporting is mandatory for all scrapie cases (sheep and goats) since the 2021 TSE data collection.** 
 

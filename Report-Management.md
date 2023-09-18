@@ -53,6 +53,20 @@ All fields from the aggregated data level of the imported report will be copied 
     <img src="images/import_report.png" alt="Image"/>
 </p>
 
+In case you need to also copy the number of negative animals, positive cases, inconclusive cases and unsuitable samples, select the **_Copy report_** option from the **File** drop-down menu. This functionality allows the replication of an existing report by copying the structure of a previously populated report.
+
+**The opened report will be completely overwritten by the copied data** (this operation is normally executed at the beginning when a new report is created and opened):
+- Create a new report in which you want to copy data into and open it
+- Select **_Copy report_** from the **_File_** menu
+- The tool will show the list of reports locally available
+- Select the report whose data you want to copy into the new report and click on **_Copy_**.
+
+<p align="center">
+    <img src="images/Copy_a_report.png" alt="Image"/>
+</p>
+
+All fields from the aggregated, sample and analytical results data level of the existing report will be copied in the new report, apart from the “Prog ID” and the “Res ID”, which will be re-generated. The user can proceed with completing the report and records can be added or removed.
+
 ## Download a report from DCF
 The tool allows to download a previously created monthly report that has been uploaded to DCF and not stored locally (as an example this can be a monthly report that was uploaded by a colleague using a different PC or because the TSE reporting tool was installed on a new computer).
 * In case a report is open, close it
