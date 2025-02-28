@@ -12,6 +12,7 @@
   * [Proxy Configuration](ProxyConfiguration)
 * [Report Definition](Report-Definition)
   * [Report Management](Report-Management)
+  * [NUTS-2 Area Selector](NUTS-2-Area-Selector)
 * [Data Preparation](Data-Preparation)
   * [BSE data](BSE-Data)
   * [Scrapie data](Scrapie-Data)
