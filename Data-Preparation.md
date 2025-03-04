@@ -37,5 +37,5 @@ Remember that the configuration of the data reporting requirements for CWD (CWD 
    <a href="BSE-Data" align="right">Next</a>
 </p>
 <p align="right">
-   <a href="Report">Previous</a>
+   <a href="NUTS-2-Area-Selector">Previous</a>
 </p>

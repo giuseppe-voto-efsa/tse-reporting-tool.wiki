@@ -87,7 +87,7 @@ _Please note that when a report is downloaded, it is _**NOT**_ automatically ope
 To close the open report, select _**Close report**_ from the _**File**_ menu.
 
 <p align="right">
-   <a href="Data-Preparation" align="right">Next</a>
+   <a href="NUTS-2-Area-Selector" align="right">Next</a>
 </p>
 <p align="right">
    <a href="Report-Definition">Previous</a>
