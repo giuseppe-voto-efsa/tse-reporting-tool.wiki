@@ -40,7 +40,7 @@ We kindly ask the users to follow the instructions below to install the most upd
       <img src="images/efsa-tse-installer-win-64bit.PNG" alt="Image"/>
     </p>
 
-7.	Double click on the 'TSE.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and will install it into your local folder. Make sure you are connected to the internet before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending on the operating system and the internet connection
+7.	Right click on the 'TSE.exe' file and choose "Run as Administrator" to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and will install it into your local folder. Make sure you are connected to the internet before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending on the operating system and the internet connection
 
 8.	The program will automatically open at the end of the installation. If the installation is blocked:
   - Please check your internet connection.
@@ -62,6 +62,7 @@ We kindly ask the users to follow the instructions below to install the most upd
 _If the connection problem persists even if you are connected to the Internet then you will need to change the proxy parameters as explained [here](ProxyConfiguration)._
 
 _Note that the application shall always be launched from the **TSE.exe** file in order to allow the system to check for updates._
+_Updates might fail if the application is not run as Administrator._
 You can add shortcut to your desktop in order to be able to directly access the tool.
 
 <p align="right">
