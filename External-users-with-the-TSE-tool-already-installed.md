@@ -23,7 +23,7 @@ EFSA has released a new installer for the TSE reporting tool using openJRE.
       <img src="images/efsa-tse-installer-win-64bit.PNG" alt="Image"/>
     </p>
   
-  4.	Launch the `TSE.exe` to get the latest version of the TSE tool.
+  4.	Run the `TSE.exe` as Administrator to get the latest version of the TSE tool. (_Updates might fail if the application is not run as Administrator._)
 
 ### Find your TSE installation folder
 If you are unsure about
