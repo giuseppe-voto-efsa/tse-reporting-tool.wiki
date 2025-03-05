@@ -7,11 +7,11 @@ Please note that if you are an internal EFSA user who has received the Windows 1
 
    ![Start](images/start.PNG)
 
-2. Now that the Software Centre is open, search for the "TSE data reporting tool" and select it
+2. Now that the Software Center is open, search for the "TSE data reporting tool" and select it
 
    ![Software Center](images/tse.PNG)
 
-3. Click on the "Install" button located at the bottom right corner of the Software Centre screen
+3. Click on the "Install" button located at the bottom right corner of the Software Center screen
 
    ![Install](images/install.PNG)
 
@@ -22,6 +22,7 @@ In addition, note that the root folder that contains the files used by the tool 
 
 If the AppData folder is not visible then follow the instructions described in this [link](https://support.microsoft.com/en-za/help/4028316/windows-view-hidden-files-and-folders-in-windows-10).
 
+_Administrator rights are not needed for EFSA installation using Software Center._
 
 <p align="right">
    <a href="First-Configuration" align="right">Next</a>
