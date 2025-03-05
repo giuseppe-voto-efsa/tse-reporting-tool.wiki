@@ -63,6 +63,7 @@ _If the connection problem persists even if you are connected to the Internet th
 
 _Note that the application shall always be launched from the **TSE.exe** file in order to allow the system to check for updates._
 _Updates might fail if the application is not run as Administrator._
+
 You can add shortcut to your desktop in order to be able to directly access the tool.
 
 <p align="right">
