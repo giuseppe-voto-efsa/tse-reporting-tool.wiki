@@ -7,7 +7,11 @@ EFSA has released a new installer for the TSE reporting tool using openJRE.
 ### Download the latest installer
 1. Find the folder where the TSE tool is currently installed (see [instructions](#find-your-tse-installation-folder) below if you don’t know how) in order to understand which version of the TSE tool to download
    
-2. Delete the content of the "app" folder
+2. Delete the content of the entire folder
+
+    <p align="center">
+      <img src="images/appfolder.png" alt="Image"/>
+    </p>
 
 3. Download the latest installer zip file, depending on whether you are using the 32-bit or 64-bit version:
   - If you see a folder named `jre` download **[64-bit](/openefsa/tse-reporting-tool/releases/latest/download/EFSA-TSE-data-submission-tool-installer-win-64bit.zip)**
@@ -23,7 +27,7 @@ EFSA has released a new installer for the TSE reporting tool using openJRE.
       <img src="images/efsa-tse-installer-win-64bit.PNG" alt="Image"/>
     </p>
   
-  4.	Run the `TSE.exe` as Administrator to get the latest version of the TSE tool. (_Updates might fail if the application is not run as Administrator._)
+  4.	Run the `TSE.exe` to get the latest version of the TSE tool. 
 
 ### Find your TSE installation folder
 If you are unsure about
