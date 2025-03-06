@@ -15,7 +15,7 @@ _All the documentation of the TSE reporting tool can be found in this wiki manua
 
 We kindly ask you to follow the below instructions to download and extract its new version:
 
-**LAUNCHING THE TOOL WITH ADMIN RIGHTS IS NEEDED TO UPDATE OR INSTALL VERSION 2.0.5 OR GREATER**
+**IF YOU ALREADY HAVE THE VERSION 2.0.4 INSTALLED AND THE UPGRADE FAILS FOLLOW THE INSTRUCTIONS LISTED BELOW (VERSION 2.0.5 OR GREATER)**
 
 - If you are a new user that has no previous version of the TSE Reporting Tool installed in your computer, please follow the [instructions](External-users-without-TSE-installation-(New-user))
 - If you are a user that has already installed the TSE Reporting Tool (any version) in your computer, please follow the [instructions](External-users-with-the-TSE-tool-already-installed)
