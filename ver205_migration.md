@@ -1,20 +1,20 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-<p align="center">
-    <img src="images/9-amendments.svg" alt="Image"/>
-</p>
-
 ## Migration to v2.0.5
 
-**THIS GUIDE IS ONLY INTENDED FOR EXTERNAL INSTALLATIONS.**
+**NOTES:**
 
-**IF YOU HAVE AN EFSA/INTERNAL INSTALLATION YOU SHOULD UPDATE THROUGH COMPANY PORTAL**
+- **THIS GUIDE IS ONLY INTENDED FOR EXTERNAL INSTALLATIONS.**
+
+- **THIS PROCEDURE IS NEEDED ONLY ONE TIME FOR EXISING INSTALLATION, NEW OR INSTALLATIONS ALREADY UPDATED THROUGH THIS METHOD DO NOT HAVE TO REPEAT IT**
+
+- **IF YOU HAVE AN EFSA/INTERNAL INSTALLATION YOU SHOULD UPDATE THROUGH COMPANY PORTAL**
 
 This new version of TSE updates the requirements to run the application.
 
 To properly install the new version some extra steps are needed, those steps can be performed automatically or manually.
 
-### Regular Update Sequence
+## Regular Update Sequence
 
 Once you start the tool an Update Prompt will appear asking to Update, press "Yes"
 
