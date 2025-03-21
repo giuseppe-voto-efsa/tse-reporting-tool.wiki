@@ -1,0 +1,234 @@
+![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
+
+<p align="center">
+    <img src="images/9-amendments.svg" alt="Image"/>
+</p>
+
+## Migration to v2.0.5
+
+**THIS GUIDE IS ONLY INTENDED FOR EXTERNAL INSTALLATIONS.**
+
+**IF YOU HAVE AN EFSA/INTERNAL INSTALLATION YOU SHOULD UPDATE THROUGH COMPANY PORTAL**
+
+This new version of TSE updates the requirements to run the application.
+
+To properly install the new version some extra steps are needed, those steps can be performed automatically or manually.
+
+### Regular Update Sequence
+
+Once you start the tool an Update Prompt will appear asking to Update, press "Yes"
+
+<p align="center">
+    <img src="images/Upgrade_Prompt205.png" alt="Image"/>
+</p>
+
+The tool, after the update, will be in a half updated stage and will present you a new Dialog.
+
+<p align="center">
+    <img src="images/Upgrade_Prompt_Choice205.png" alt="Image"/>
+</p>
+
+### Open 2.0.4
+Selecting this option will momentarly downgrade the version to the previous one, this has been made to not disrupt the possibility to work if you cannot upgrade right away.
+
+After the download TSE will open, even if it shows version "2.0.5" it is running the 2.0.4, this happens because the app is not fully updated yet.
+
+<p align="center">
+    <img src="images/Prev_Version205.png" alt="Image"/>
+</p>
+
+## Auto Update 
+
+If you have Admin Rights you can Automatically Update TSE.
+
+When asked about the installed version select **EXTERNAL**
+
+<p align="center">
+    <img src="images/Upgrade_Prompt_External205.png" alt="Image"/>
+</p>
+
+The tool will download the Upgrade Assistant and prompt you to Open the Upgrade Assistant **As Administrator.**
+
+<p align="center">
+    <img src="images/Upgrade_Prompt_OpenAssistant.png" alt="Image"/>
+</p>
+
+<p align="center">
+    <img src="images/Upgrade_Folder205.png" alt="Image"/>
+</p>
+
+Once Opened the Upgrade Assistant will look like this
+
+<p align="center">
+    <img src="images/Upgrade_Assistant_Home.png" alt="Image"/>
+</p>
+
+If you do not know where the TSE tool installer is located press "Auto Detect", The Upgrade Assistant will try to find it for you.
+
+The Upgrade Assistant will inform you if it finds the Installer or not.
+
+If this prompt is shown then you have to Manually select the TSE.exe file, you can refer to "Find the Installer Location" section to find it.
+
+<p align="center">
+    <img src="images/Upgrade_Assistant_NotFound.png" alt="Image"/>
+</p>
+
+**WARNING: SELECT THE TSE.exe FILE AND NOT ANY OTHER FILE.**
+
+**THE MANUAL SELECTION OVERRIDES ANY CONTROL AND WILL WORK AS IF THE SELECTED FILE IS TSE.exe.**
+
+**IF ANOTHER FILE IS SELECTED YOU COULD LOSE DATA.**
+
+If the Auto Detect has found the installer or if you have selected a file using Manual Select the "Start Upgrade" button will become Enabled, press it to start the Upgrade.
+
+Some Questions will be asked, those are listed down here.
+
+- Do you want to preserve previous settings and data?
+  - **[Suggested] Yes:** No data is lost during the Upgrade
+  - No: The Upgrade Assistant will be performing a Clean Install resetting settings and data.
+- Do you want to create a shortcut to Desktop?
+  - **[Suggested] Yes:**  A new shortcut called "TSE" will be created on the Desktop. 
+  - No: No shortcut will be created. (To create the shortcut later refer to the "Create the shortcut" section)
+
+ **(Note: The shortcut to the previous version won't work even if you choose no)**
+
+After the Upgrade Assistant shows a Popup with "Done." you can close the app and start the "TSE" shortcut on the Desktop.
+
+<p align="center">
+    <img src="images/Upgrade_Icon_Tool.png" alt="Image"/>
+</p>
+
+## Manual Update
+
+Open the TSE installer location, if you do not know where it is refer to "Find the Installer Location" section to find it.
+
+It should look like this.
+
+<p align="center">
+    <img src="images/Upgrade_Folder_OldInstall.png" alt="Image"/>
+</p>
+
+Download the File at [this link](https://github.com/openefsa/tse-reporting-tool/releases/download/2.0.5/EFSA-TSE-data-submission-tool-installer-win-64bit.zip) and extract everything into this folder.
+
+The result should be this.
+
+<p align="center">
+    <img src="images/Upgrade_Folder_MidInstall.png" alt="Image"/>
+</p>
+
+Move any Folder and File that is not highlighted (app, config, jre, logs, temp, TSE.exe) into the folder data, if windows asks to overwrite some files select Yes.
+
+The expected result is this.
+
+<p align="center">
+    <img src="images/Upgrade_Folder_NewInstall.png" alt="Image"/>
+</p>
+
+Inside the data folder you should find the following
+
+<p align="center">
+    <img src="images/Upgrade_Folder_OldInstall.png" alt="Image"/>
+</p>
+
+The installation is now complete.
+
+**(Note: the app folder might be missing if the previous installation had a modified githubConfig.xml)**
+
+### Create the shortcut
+
+Right click on "preloader.exe", select "Show More Options" and then press "Create Shortcut"
+
+<p align="center">
+    <img src="images/Upgrade_Folder_Shortcut1.png" alt="Image"/>
+</p>
+
+Rename the Shortcut as "TSE"
+
+<p align="center">
+    <img src="images/Upgrade_Folder_Shortcut2.png" alt="Image"/>
+</p>
+
+Right click on "TSE" and press "Properties" then press "Change Icon"
+
+<p align="center">
+    <img src="images/Upgrade_Folder_Shortcut3.png" alt="Image"/>
+</p>
+
+Press "Browse"
+
+<p align="center">
+    <img src="images/Upgrade_Folder_Shortcut4.png" alt="Image"/>
+</p>
+
+Select the location of "TSE.exe" inside the data folder in which you have just copyed the file and press "Open"
+
+<p align="center">
+    <img src="images/Upgrade_Folder_Shortcut5.png" alt="Image"/>
+</p>
+
+Select the TSE icon and press "OK"
+
+<p align="center">
+    <img src="images/Upgrade_Folder_Shortcut6.png" alt="Image"/>
+</p>
+
+Press "Apply" and then "OK"
+
+<p align="center">
+    <img src="images/Upgrade_Folder_Shortcut7.png" alt="Image"/>
+</p>
+
+You now have the shortcut you can move everywhere you want that correctly opens the new version of TSE.
+
+## Troubleshooting
+
+### The Application closes itself and will not start - 1
+
+Go to your user folder (Press "Windows" and "R" simultaneously, write %userprofile% and press "Enter")
+
+Locate the folder with name ".javatools" and delete it
+
+Restart TSE from the shortcut.
+
+### The Application closes itself and will not start - 2
+
+Go to your user folder (Press "Windows" and "R" simultaneously, write %userprofile% and press "Enter")
+
+Locate the folder with name ".javatools" open it, open the folder "installer" and launch "Upgrade Assistant.exe" as Administrator
+
+Follow the previous instruction on how to use Update Assistant.
+
+### The Application closes itself and will not start - 3
+
+Go to your user folder (Press "Windows" and "R" simultaneously, write %userprofile% and press "Enter")
+
+Locate the folder with name ".javatools" and delete it
+
+Go to your TSE installation folder and delete the contents
+
+Download the file at [this link](https://github.com/openefsa/tse-reporting-tool/releases/download/2.0.5/EFSA-TSE-data-submission-tool-installer-win-64bit.zip) and extract it into the folder.
+
+The expected result is this.
+
+<p align="center">
+    <img src="images/Upgrade_Folder_NewInstall.png" alt="Image"/>
+</p>
+
+To create the Shortcut for the tool refer to "Create the shortcut" section.
+
+### Find the TSE installation location
+If dont know the location of your TSE installation folder Right Click the shortcut you use to launch the tool
+(e.g. desktop icon) and:
+  - Right-click and select `Properties`
+  <p>
+    <img src="images/TSE Right-Click-Marked.png" alt="TSE Right-Click"/>
+  </p>
+  
+  - Under `Shortcut` tab,
+  click the button
+  `Open File Location`
+  <p>
+    <img src="images/TSE Properties-Marked.png" alt="TSE Properties"/>
+  </p>
+  
+  - This will directly open the folder of your TSE installation
