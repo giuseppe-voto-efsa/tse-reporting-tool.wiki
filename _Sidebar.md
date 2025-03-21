@@ -3,6 +3,7 @@
 * [Requirements](Requirements)
 * [Disclaimer](Disclaimer)
 * [Tool Installation](Tool-Installation)
+  * [External user Upgrading from 2.0.4 to 2.0.5 or Newer](ver205_migration)
   * [External users without TSE installation (New user)](External-users-without-TSE-installation-(New-user))
   * [External users with the TSE tool already installed](External-users-with-the-TSE-tool-already-installed)
   * [Internal (EFSA) users](Internal-(EFSA)-users)
