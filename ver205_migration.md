@@ -8,6 +8,8 @@
 
 - **THIS PROCEDURE IS NEEDED ONLY ONE TIME FOR EXISING INSTALLATION, NEW OR INSTALLATIONS ALREADY UPDATED THROUGH THIS METHOD DO NOT HAVE TO REPEAT IT**
 
+- **THIS PROCEDURE MIGHT REQUIRE ADMINISTRATOR RIGHTS DEPENDING ON YOUR SYSTEM/TOOL CONFIGURATION.** 
+
 - **IF YOU HAVE AN EFSA/INTERNAL INSTALLATION YOU SHOULD UPDATE THROUGH COMPANY PORTAL**
 
 This new version of TSE updates the requirements to run the application.
@@ -37,7 +39,13 @@ After the download TSE will open, even if it shows version "2.0.5" it is running
     <img src="images/Prev_Version205.png" alt="Image" style="width: 600px"/>
 </p>
 
-## Auto Update 
+## Auto Update (Admin Rights Required)
+
+![](images/capture2.png)
+
+- **ADMINISTRATOR RIGHTS ARE REQUIRED FOR THIS METHOD**
+
+![](images/capture2.png)
 
 If you have Admin Rights you can Automatically Update TSE.
 
