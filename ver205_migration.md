@@ -75,7 +75,7 @@ If you do not know where the TSE tool installer is located press "Auto Detect", 
 
 The Upgrade Assistant will inform you if it finds the Installer or not.
 
-If this prompt is shown then you have to Manually select the TSE.exe file, you can refer to ["Find the Installer Location"](#find-the-installer-location) section to find it.
+If this prompt is shown then you have to Manually select the TSE.exe file, you can refer to ["Find the Installer Location"](#Find-the-TSE-installation-location) section to find it.
 
 <p align="center">
     <img src="images/Upgrade_Assistant_NotFound.png" alt="Image" style="width: 400px"/>
@@ -108,7 +108,7 @@ After the Upgrade Assistant shows a Popup with "Done." you can close the app and
 
 ## Manual Update
 
-Open the TSE installer location, if you do not know where it is refer to ["Find the Installer Location"](#find-the-installer-location) section to find it.
+Open the TSE installer location, if you do not know where it is refer to ["Find the Installer Location"](#Find-the-TSE-installation-location) section to find it.
 
 It should look like this.
 
