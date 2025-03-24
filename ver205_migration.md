@@ -19,13 +19,13 @@ To properly install the new version some extra steps are needed, those steps can
 Once you start the tool an Update Prompt will appear asking to Update, press "Yes"
 
 <p align="center">
-    <img src="images/Upgrade_Prompt205.png" alt="Image"/>
+    <img src="images/Upgrade_Prompt205.png" alt="Image" style="width: 400px"/>
 </p>
 
 The tool, after the update, will be in a half updated stage and will present you a new Dialog.
 
 <p align="center">
-    <img src="images/Upgrade_Prompt_Choice205.png" alt="Image"/>
+    <img src="images/Upgrade_Prompt_Choice205.png" alt="Image" style="width: 400px"/>
 </p>
 
 ### Open 2.0.4
@@ -34,7 +34,7 @@ Selecting this option will momentarly downgrade the version to the previous one,
 After the download TSE will open, even if it shows version "2.0.5" it is running the 2.0.4, this happens because the app is not fully updated yet.
 
 <p align="center">
-    <img src="images/Prev_Version205.png" alt="Image"/>
+    <img src="images/Prev_Version205.png" alt="Image" style="width: 600px"/>
 </p>
 
 ## Auto Update 
@@ -44,23 +44,23 @@ If you have Admin Rights you can Automatically Update TSE.
 When asked about the installed version select **EXTERNAL**
 
 <p align="center">
-    <img src="images/Upgrade_Prompt_External205.png" alt="Image"/>
+    <img src="images/Upgrade_Prompt_External205.png" alt="Image" style="width: 200px"/>
 </p>
 
 The tool will download the Upgrade Assistant and prompt you to Open the Upgrade Assistant **As Administrator.**
 
 <p align="center">
-    <img src="images/Upgrade_Prompt_OpenAssistant.png" alt="Image"/>
+    <img src="images/Upgrade_Prompt_OpenAssistant.png" alt="Image" style="width: 400px"/>
 </p>
 
 <p align="center">
-    <img src="images/Upgrade_Folder205.png" alt="Image"/>
+    <img src="images/Upgrade_Folder205.png" alt="Image" style="width: 400px"/>
 </p>
 
 Once Opened the Upgrade Assistant will look like this
 
 <p align="center">
-    <img src="images/Upgrade_Assistant_Home.png" alt="Image"/>
+    <img src="images/Upgrade_Assistant_Home.png" alt="Image" style="width: 400px"/>
 </p>
 
 If you do not know where the TSE tool installer is located press "Auto Detect", The Upgrade Assistant will try to find it for you.
@@ -70,7 +70,7 @@ The Upgrade Assistant will inform you if it finds the Installer or not.
 If this prompt is shown then you have to Manually select the TSE.exe file, you can refer to "Find the Installer Location" section to find it.
 
 <p align="center">
-    <img src="images/Upgrade_Assistant_NotFound.png" alt="Image"/>
+    <img src="images/Upgrade_Assistant_NotFound.png" alt="Image" style="width: 400px"/>
 </p>
 
 **WARNING: SELECT THE TSE.exe FILE AND NOT ANY OTHER FILE.**
@@ -95,7 +95,7 @@ Some Questions will be asked, those are listed down here.
 After the Upgrade Assistant shows a Popup with "Done." you can close the app and start the "TSE" shortcut on the Desktop.
 
 <p align="center">
-    <img src="images/Upgrade_Icon_Tool.png" alt="Image"/>
+    <img src="images/Upgrade_Icon_Tool.png" alt="Image" style="width: 200px"/>
 </p>
 
 ## Manual Update
@@ -105,7 +105,7 @@ Open the TSE installer location, if you do not know where it is refer to "Find t
 It should look like this.
 
 <p align="center">
-    <img src="images/Upgrade_Folder_OldInstall.png" alt="Image"/>
+    <img src="images/Upgrade_Folder_OldInstall.png" alt="Image" style="width: 300px"/>
 </p>
 
 Download the File at [this link](https://github.com/openefsa/tse-reporting-tool/releases/download/2.0.5/EFSA-TSE-data-submission-tool-installer-win-64bit.zip) and extract everything into this folder.
@@ -113,7 +113,7 @@ Download the File at [this link](https://github.com/openefsa/tse-reporting-tool/
 The result should be this.
 
 <p align="center">
-    <img src="images/Upgrade_Folder_MidInstall.png" alt="Image"/>
+    <img src="images/Upgrade_Folder_MidInstall.png" alt="Image" style="width: 200px"/>
 </p>
 
 Move any Folder and File that is not highlighted (app, config, jre, logs, temp, TSE.exe) into the folder data, if windows asks to overwrite some files select Yes.
@@ -121,13 +121,13 @@ Move any Folder and File that is not highlighted (app, config, jre, logs, temp, 
 The expected result is this.
 
 <p align="center">
-    <img src="images/Upgrade_Folder_NewInstall.png" alt="Image"/>
+    <img src="images/Upgrade_Folder_NewInstall.png" alt="Image" style="width: 200px"/>
 </p>
 
 Inside the data folder you should find the following
 
 <p align="center">
-    <img src="images/Upgrade_Folder_OldInstall.png" alt="Image"/>
+    <img src="images/Upgrade_Folder_OldInstall.png" alt="Image" style="width: 300px"/>
 </p>
 
 The installation is now complete.
@@ -139,43 +139,43 @@ The installation is now complete.
 Right click on "preloader.exe", select "Show More Options" and then press "Create Shortcut"
 
 <p align="center">
-    <img src="images/Upgrade_Folder_Shortcut1.png" alt="Image"/>
+    <img src="images/Upgrade_Folder_Shortcut1.png" alt="Image" style="width: 300px"/>
 </p>
 
 Rename the Shortcut as "TSE"
 
 <p align="center">
-    <img src="images/Upgrade_Folder_Shortcut2.png" alt="Image"/>
+    <img src="images/Upgrade_Folder_Shortcut2.png" alt="Image" style="width: 300px"/>
 </p>
 
 Right click on "TSE" and press "Properties" then press "Change Icon"
 
 <p align="center">
-    <img src="images/Upgrade_Folder_Shortcut3.png" alt="Image"/>
+    <img src="images/Upgrade_Folder_Shortcut3.png" alt="Image" style="width: 400px"/>
 </p>
 
 Press "Browse"
 
 <p align="center">
-    <img src="images/Upgrade_Folder_Shortcut4.png" alt="Image"/>
+    <img src="images/Upgrade_Folder_Shortcut4.png" alt="Image" style="width: 400px"/>
 </p>
 
 Select the location of "TSE.exe" inside the data folder in which you have just copyed the file and press "Open"
 
 <p align="center">
-    <img src="images/Upgrade_Folder_Shortcut5.png" alt="Image"/>
+    <img src="images/Upgrade_Folder_Shortcut5.png" alt="Image" style="width: 600px"/>
 </p>
 
 Select the TSE icon and press "OK"
 
 <p align="center">
-    <img src="images/Upgrade_Folder_Shortcut6.png" alt="Image"/>
+    <img src="images/Upgrade_Folder_Shortcut6.png" alt="Image" style="width: 400px"/>
 </p>
 
 Press "Apply" and then "OK"
 
 <p align="center">
-    <img src="images/Upgrade_Folder_Shortcut7.png" alt="Image"/>
+    <img src="images/Upgrade_Folder_Shortcut7.png" alt="Image" style="width: 400px"/>
 </p>
 
 You now have the shortcut you can move everywhere you want that correctly opens the new version of TSE.
@@ -211,7 +211,7 @@ Download the file at [this link](https://github.com/openefsa/tse-reporting-tool/
 The expected result is this.
 
 <p align="center">
-    <img src="images/Upgrade_Folder_NewInstall.png" alt="Image"/>
+    <img src="images/Upgrade_Folder_NewInstall.png" alt="Image" style="width: 300px"/>
 </p>
 
 To create the Shortcut for the tool refer to "Create the shortcut" section.
