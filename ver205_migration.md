@@ -10,13 +10,11 @@
 
 - **THIS PROCEDURE MIGHT REQUIRE ADMINISTRATOR RIGHTS DEPENDING ON YOUR SYSTEM/TOOL CONFIGURATION.** 
 
-- **IF YOU HAVE AN EFSA/INTERNAL INSTALLATION YOU SHOULD UPDATE THROUGH COMPANY PORTAL**
-
 This new version of TSE updates the requirements to run the application.
 
 To properly install the new version some extra steps are needed, those steps can be performed automatically or manually.
 
-## Regular Update Sequence
+## Version Update
 
 Once you start the tool an Update Prompt will appear asking to Update, press "Yes"
 
@@ -28,15 +26,6 @@ The tool, after the update, will be in a half updated stage and will present you
 
 <p align="center">
     <img src="images/Upgrade_Prompt_Choice205.png" alt="Image" style="width: 400px"/>
-</p>
-
-### Open 2.0.4
-Selecting this option will momentarly downgrade the version to the previous one, this has been made to not disrupt the possibility to work if you cannot upgrade right away.
-
-After the download TSE will open, even if it shows version "2.0.5" it is running the 2.0.4, this happens because the app is not fully updated yet.
-
-<p align="center">
-    <img src="images/Prev_Version205.png" alt="Image" style="width: 600px"/>
 </p>
 
 ## Auto Update (Admin Rights Required)
@@ -106,7 +95,23 @@ After the Upgrade Assistant shows a Popup with "Done." you can close the app and
     <img src="images/Upgrade_Icon_Tool.png" alt="Image" style="width: 200px"/>
 </p>
 
-## Manual Update
+## Do not update
+Selecting this option will momentarly downgrade the version to the previous one, this has been made to not disrupt the possibility to work if you cannot upgrade right away.
+
+After the download TSE will open, even if it shows version "2.0.5" it is running the 2.0.4, this happens because the app is not fully updated yet.
+
+<p align="center">
+    <img src="images/Prev_Version205.png" alt="Image" style="width: 600px"/>
+</p>
+
+## How to Install
+Selecting this option will open this wiki page.
+
+
+
+## Troubleshooting
+
+### The auto-installation failed / Manual Update
 
 Open the TSE installer location, if you do not know where it is refer to ["Find the Installer Location"](#Find-the-TSE-installation-location) section to find it.
 
@@ -142,7 +147,7 @@ The installation is now complete.
 
 **(Note: the app folder might be missing if the previous installation had a modified githubConfig.xml)**
 
-### Create the shortcut
+#### Create the shortcut
 
 Right click on "preloader.exe", select "Show More Options" and then press "Create Shortcut"
 
@@ -188,7 +193,6 @@ Press "Apply" and then "OK"
 
 You now have the shortcut you can move everywhere you want that correctly opens the new version of TSE.
 
-## Troubleshooting
 
 ### The Application closes itself and will not start - 1
 
